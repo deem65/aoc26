@@ -18,13 +18,10 @@ int main()
     {
         if (freq > top3.back().second) {
             int i{ 2 };
-
-            while (i > 0 && freq > top3[i - 1].second)
-            {
+            while (i > 0 && freq > top3[i - 1].second) {
                 top3[i] = top3[i - 1];
                 --i;
             }
-
             top3[i] = { num, freq };
         }
     }
